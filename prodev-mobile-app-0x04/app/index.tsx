@@ -41,7 +41,7 @@ export default function Index() {
            </Link>
 
 
-                <Link href="/Sign" style={styles.transparentButton}>
+                <Link href="/signin" style={styles.transparentButton}>
               <Text style={styles.textSmall}>Sign In</Text>
              </Link>
 
